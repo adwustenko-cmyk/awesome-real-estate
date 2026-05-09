@@ -118,6 +118,7 @@
 
 ### Foundational Geospatial & Urban Data
 
+- [Bali Corridor Yields](https://github.com/adwustenko-cmyk/bali-corridor-yields) - Open dataset (CC BY 4.0) of stabilised year-2 rental yield ranges for 26 sub-zones across Bali, Phuket and Lombok property corridors. Includes occupancy, ADR seasonal splits, currency overlay (USD/IDR/THB), operator-quality multipliers, and quarterly retrospectives. Refreshed quarterly. Python and Node loaders included.
 - [Awesome Spatial Data](https://github.com/bchapuis/awesome-spatial-data) - A meta-list for foundational global spatial datasets.
 - [Awesome Urban Datasets](https://github.com/urban-toolkit/awesome-urban-datasets) - Curated public datasets for urban planning.
 - [Awesome Geospatial](https://github.com/sacridini/Awesome-Geospatial) - A broad compilation of geospatial tools and resources.
